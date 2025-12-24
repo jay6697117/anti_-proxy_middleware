@@ -1,0 +1,489 @@
+Starting sanitization proxy on port 8046 -> http://127.0.0.1:8045
+Usage: export ANTHROPIC_BASE_URL=http://127.0.0.1:8046
+ * Serving Flask app 'proxy_middleware'
+ * Debug mode: off
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8046
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:51] "POST /v1/messages?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:52] "POST /v1/messages?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:53] "POST /v1/messages?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/api/event_logging/batch
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:54] "[33mPOST /api/event_logging/batch HTTP/1.1[0m" 404 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/api/event_logging/batch
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "[33mPOST /api/event_logging/batch HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:55] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/api/event_logging/batch
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:57] "[33mPOST /api/event_logging/batch HTTP/1.1[0m" 404 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/api/event_logging/batch
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:18:59] "[33mPOST /api/event_logging/batch HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:19:00] "POST /v1/messages?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/api/event_logging/batch
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:19:01] "[33mPOST /api/event_logging/batch HTTP/1.1[0m" 404 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/api/event_logging/batch
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:19:08] "[33mPOST /api/event_logging/batch HTTP/1.1[0m" 404 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/api/event_logging/batch
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:19:09] "[33mPOST /api/event_logging/batch HTTP/1.1[0m" 404 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/api/event_logging/batch
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:19:22] "[33mPOST /api/event_logging/batch HTTP/1.1[0m" 404 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:19:26] "POST /v1/messages?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:19:27] "[31m[1mPOST /v1/messages?beta=true HTTP/1.1[0m" 400 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:19:28] "[31m[1mPOST /v1/messages?beta=true HTTP/1.1[0m" 400 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/api/event_logging/batch
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:19:30] "[33mPOST /api/event_logging/batch HTTP/1.1[0m" 404 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/api/event_logging/batch
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:19:40] "[33mPOST /api/event_logging/batch HTTP/1.1[0m" 404 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/api/event_logging/batch
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:04] "[33mPOST /api/event_logging/batch HTTP/1.1[0m" 404 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:16] "POST /v1/messages?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:16] "POST /v1/messages?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:17] "POST /v1/messages?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:17] "POST /v1/messages?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:19] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/api/event_logging/batch
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:20] "[33mPOST /api/event_logging/batch HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:20] "POST /v1/messages?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/api/event_logging/batch
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:20] "[33mPOST /api/event_logging/batch HTTP/1.1[0m" 404 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/api/event_logging/batch
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:22] "[33mPOST /api/event_logging/batch HTTP/1.1[0m" 404 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:25] "POST /v1/messages?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/api/event_logging/batch
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:25] "[33mPOST /api/event_logging/batch HTTP/1.1[0m" 404 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/api/event_logging/batch
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:27] "[33mPOST /api/event_logging/batch HTTP/1.1[0m" 404 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/api/event_logging/batch
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:31] "[33mPOST /api/event_logging/batch HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:31] "POST /v1/messages?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:31] "[31m[1mPOST /v1/messages?beta=true HTTP/1.1[0m" 400 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:32] "[31m[1mPOST /v1/messages?beta=true HTTP/1.1[0m" 400 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/api/event_logging/batch
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:35] "[33mPOST /api/event_logging/batch HTTP/1.1[0m" 404 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/api/event_logging/batch
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:36] "[33mPOST /api/event_logging/batch HTTP/1.1[0m" 404 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:42] "POST /v1/messages?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:43] "POST /v1/messages?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:44] "POST /v1/messages?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:44] "POST /v1/messages?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/api/event_logging/batch
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:46] "[33mPOST /api/event_logging/batch HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:46] "POST /v1/messages?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages/count_tokens
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages/count_tokens?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/api/event_logging/batch
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "[33mPOST /api/event_logging/batch HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:47] "POST /v1/messages?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/api/event_logging/batch
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:49] "[33mPOST /api/event_logging/batch HTTP/1.1[0m" 404 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/api/event_logging/batch
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:52] "[33mPOST /api/event_logging/batch HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:52] "POST /v1/messages?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/api/event_logging/batch
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:53] "[33mPOST /api/event_logging/batch HTTP/1.1[0m" 404 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:55] "[31m[1mPOST /v1/messages?beta=true HTTP/1.1[0m" 400 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:56] "POST /v1/messages?beta=true HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:56] "[31m[1mPOST /v1/messages?beta=true HTTP/1.1[0m" 400 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/api/event_logging/batch
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:20:58] "[33mPOST /api/event_logging/batch HTTP/1.1[0m" 404 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/api/event_logging/batch
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:21:01] "[33mPOST /api/event_logging/batch HTTP/1.1[0m" 404 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:21:04] "[31m[1mPOST /v1/messages?beta=true HTTP/1.1[0m" 400 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/v1/messages
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:21:05] "[31m[1mPOST /v1/messages?beta=true HTTP/1.1[0m" 400 -
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:21:05] "POST /v1/messages?beta=true HTTP/1.1" 200 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/api/event_logging/batch
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:21:07] "[33mPOST /api/event_logging/batch HTTP/1.1[0m" 404 -
+INFO:__main__:Sanitized request to http://127.0.0.1:8045/api/event_logging/batch
+INFO:werkzeug:127.0.0.1 - - [24/Dec/2025 18:21:14] "[33mPOST /api/event_logging/batch HTTP/1.1[0m" 404 -
